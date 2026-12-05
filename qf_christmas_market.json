@@ -2,9 +2,9 @@
     "version": "1.0.0",
     "descriptions": [
         "Added a Christmas market: stalls placed by the admin, a seller at every stall and a shop at the counter",
-        "Added 10 decorations as items, put up on the ground, on a wall or as a garland between two points",
+        "Added 13 decorations as items, put up on the ground, on a wall or as a garland between two points",
+        "Added a candle lantern you can carry lit and set down anywhere",
         "Added lights that come on in the evening and season dates that repeat every year",
-        "Added a contest for the best decorated place with a ranking in the admin panel",
         "Added the in-game admin panel, Discord logs and 9 languages"
     ]
 }
