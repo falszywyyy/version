@@ -1,5 +1,5 @@
 {
-    "version": "1.1.1",
+    "version": "1.1.2",
     "descriptions": [
         "Fixed Qbox support, the script now uses the qbx_core exports",
         "Fixed invoices marked as paid without any money being moved, a failed payment is now refunded",
