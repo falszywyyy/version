@@ -1,8 +1,15 @@
 {
-    "version": "1.1.1",
+    "version": "1.1.2",
     "descriptions": [
-        "Resolved an issue where paying a society bill would deduct funds from the player's personal wallet instead of the payer's society account.",
-        "Refactored `Editable.ProcessPayment` to use asynchronous callbacks, ensuring reliable database updates and state management.",
-        "Added robust checks for `target_society` to ensure funds are routed correctly between organizations (e.g., Police to EMS)."
+        "Fixed Qbox support, the script now uses the qbx_core exports",
+        "Fixed invoices marked as paid without any money being moved, a failed payment is now refunded",
+        "Fixed society payments with Renewed-Banking, qb-banking and esx_addonaccount",
+        "Fixed Pay All for society invoices, it now uses the society account",
+        "Fixed personal invoices losing the money when the sender was offline",
+        "Fixed invoices with decimal prices getting stuck on creation",
+        "Fixed server exports that always returned an error",
+        "Fixed Config.Currency not being used in the tablet",
+        "Added working limits for invoice creation, set in config/config.lua",
+        "Added missing translations"
     ]
 }
