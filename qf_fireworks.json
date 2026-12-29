@@ -1,0 +1,10 @@
+{
+    "version": "1.0.0",
+    "descriptions": [
+        "Added fireworks stalls placed by the admin, a seller at every stall and a shop at the counter",
+        "Added 10 fireworks and a lighter as items, with our own effects in 20 kinds and 10 colours",
+        "Added setting a firework down with an animation, a 12 second fuse with a timer, and sound that comes late by the distance",
+        "Added a yearly midnight show from up to 6 launch sites with a countdown for every player",
+        "Added the in-game admin panel, Discord logs and 9 languages"
+    ]
+}
